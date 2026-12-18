@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ALDOOQ — الدووق لخدمات التعقيب</title>
+<meta name="description" content="ALDOOQ — الدووق لخدمات التعقيب. Company formation, trade licences, visas, residence permits and PRO services in Qatar.">
+<style>
+:root{--navy:#071a33;--navy2:#0b2749;--gold:#c9a227;--gold2:#e6c65c;--ink:#16233a;--muted:#5b6b82;--bg:#f6f8fb;--line:#e3e9f2}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:"Segoe UI",Tahoma,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.65}
+a{text-decoration:none;color:inherit}
+.wrap{max-width:1140px;margin:0 auto;padding:0 22px}
+header{position:sticky;top:0;z-index:50;background:rgba(7,26,51,.97);border-bottom:2px solid var(--gold)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:13px 0}
+.logo{display:flex;align-items:center;gap:12px;color:#fff}
+.mark{width:46px;height:46px;border:2px solid var(--gold);border-radius:10px;display:grid;place-items:center;font-size:25px;font-weight:800;color:var(--gold2);background:rgba(201,162,39,.12)}
+.logo b{font-size:23px;letter-spacing:3px;display:block;line-height:1.1}
+.logo span{font-size:13px;color:#cfd9e8}
+.menu{display:flex;gap:24px;color:#e8eef7;font-size:15px}
+.menu a:hover{color:var(--gold2)}
+.btn{display:inline-block;padding:12px 24px;border-radius:999px;font-weight:700;font-size:15px;transition:.2s}
+.btn-ghost{border:1.5px solid rgba(255,255,255,.55);color:#fff}
+.btn-ghost:hover{border-color:var(--gold2);color:var(--gold2)}
+.btn-wa{background:#22b45e;color:#fff}
+.btn-wa:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(34,180,94,.35)}
+.hero{background:radial-gradient(900px 480px at 85% -10%,rgba(201,162,39,.28),transparent 60%),linear-gradient(150deg,var(--navy) 20%,var(--navy2));color:#fff;padding:84px 0 76px;text-align:center}
+.badge{display:inline-block;border:1px solid rgba(230,198,92,.6);color:var(--gold2);border-radius:999px;padding:5px 18px;font-size:13.5px;letter-spacing:1px;margin-bottom:24px}
+.hero h1{font-size:clamp(38px,7vw,64px);letter-spacing:6px;line-height:1.1}
+.hero h1 .ar{display:block;letter-spacing:0;font-size:clamp(27px,5vw,42px);color:var(--gold2);margin-top:10px}
+.rule{width:90px;height:3px;background:var(--gold);margin:28px auto;border-radius:3px}
+.hero p{max-width:760px;margin:0 auto 14px;font-size:clamp(16.5px,2.4vw,20px);color:#dbe5f2}
+.hero p.ar{font-size:clamp(17px,2.6vw,21px);color:#fff}
+.hero .cta{margin-top:34px;display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.chips{margin-top:42px;display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.chips span{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);padding:7px 16px;border-radius:999px;font-size:14px;color:#e8eef7}
+section{padding:76px 0}
+.sec-head{text-align:center;margin-bottom:46px}
+.sec-head .kicker{color:var(--gold);font-weight:800;letter-spacing:3px;font-size:13px;text-transform:uppercase}
+.sec-head h2{font-size:clamp(27px,4.4vw,38px);color:var(--navy);margin:8px 0 4px}
+.sec-head p{color:var(--muted);font-size:17px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(245px,1fr));gap:20px}
+.card{background:#fff;border:1px solid var(--line);border-top:4px solid var(--gold);border-radius:14px;padding:26px 24px;transition:.2s}
+.card:hover{transform:translateY(-4px);box-shadow:0 16px 34px rgba(7,26,51,.12)}
+.card .num{font-size:13px;font-weight:800;color:var(--gold);letter-spacing:2px}
+.card h3{color:var(--navy);font-size:18.5px;margin:8px 0 2px;line-height:1.35}
+.card h4{color:var(--gold);font-size:16.5px;margin-bottom:10px}
+.card p{color:var(--muted);font-size:14.5px}
+.why{background:linear-gradient(150deg,var(--navy),var(--navy2));color:#fff}
+.why .sec-head h2{color:#fff}.why .sec-head p{color:#c7d4e6}
+.feats{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.feat{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:26px 24px;text-align:center}
+.feat .ico{font-size:32px;color:var(--gold2)}
+.feat h3{margin:10px 0 4px;font-size:18px}
+.feat h4{color:var(--gold2);font-size:16px;margin-bottom:8px}
+.feat p{color:#c7d4e6;font-size:14.5px}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px;text-align:center}
+.step .n{width:54px;height:54px;margin:0 auto 14px;border-radius:50%;background:var(--navy);color:var(--gold2);display:grid;place-items:center;font-size:21px;font-weight:800;border:2px solid var(--gold)}
+.step h3{color:var(--navy);margin-bottom:4px}
+.step p{color:var(--muted);font-size:15px}
+.contact{background:#fff;border:1px solid var(--line);border-radius:20px;padding:52px 30px;text-align:center;box-shadow:0 20px 44px rgba(7,26,51,.08)}
+.contact h2{color:var(--navy);font-size:clamp(26px,4.4vw,36px)}
+.contact .ar{color:var(--gold);font-size:20px;font-weight:700;margin:6px 0 14px}
+.contact p{color:var(--muted);max-width:640px;margin:0 auto 28px}
+.contact .cta{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.btn-navy{background:var(--navy);color:#fff}
+.btn-navy:hover{background:var(--navy2)}
+footer{background:var(--navy);color:#aebdd2;padding:38px 0;text-align:center;font-size:14.5px;border-top:2px solid var(--gold)}
+footer b{color:#fff;letter-spacing:3px}
+footer a{color:var(--gold2)}
+.wa-float{position:fixed;bottom:22px;inset-inline-end:22px;z-index:60;background:#22b45e;color:#fff;width:60px;height:60px;border-radius:50%;display:grid;place-items:center;font-size:28px;box-shadow:0 12px 28px rgba(0,0,0,.28)}
+.wa-float:hover{transform:scale(1.07)}
+@media(max-width:720px){.menu{display:none}.hero{padding:58px 0}section{padding:54px 0}}
+</style>
+</head>
+<body>
+<header>
+<div class="wrap nav">
+<a class="logo" href="#top"><span class="mark">A</span><span><b>ALDOOQ</b><span>الدووق لخدمات التعقيب</span></span></a>
+<nav class="menu">
+<a href="#services">Services · الخدمات</a>
+<a href="#why">Why Us · لماذا نحن</a>
+<a href="#contact">Contact · تواصل معنا</a>
+</nav>
+<a class="btn btn-wa" href="https://wa.me/97433378737" target="_blank" rel="noopener">WhatsApp</a>
+</div>
+</header>
+<div class="hero" id="top">
+<div class="wrap">
+<span class="badge">PRO SERVICES · QATAR &nbsp;|&nbsp; خدمات التعقيب · قطر</span>
+<h1>ALDOOQ<span class="ar">الدووق لخدمات التعقيب</span></h1>
+<div class="rule"></div>
+<p>A complete, specialised and experienced company at your service — <strong>for the cost of a single PRO.</strong></p>
+<p class="ar" dir="rtl" lang="ar">شركة متكاملة ومتخصصة وذات خبرة في خدمتك — <strong>بتكلفة معقّب واحد فقط.</strong></p>
+<div class="cta">
+<a class="btn btn-wa" href="https://wa.me/97433378737" target="_blank" rel="noopener">💬 WhatsApp · +974 33378737</a>
+<a class="btn btn-ghost" href="mailto:Aldooqservices@gmail.com">✉ Aldooqservices@gmail.com</a>
+</div>
+<div class="chips"><span>✓ Complete · متكاملة</span><span>✓ Specialised · متخصصة</span><span>✓ Experienced · ذات خبرة</span></div>
+</div>
+</div>
+<section id="services">
+<div class="wrap">
+<div class="sec-head">
+<div class="kicker">Our Services</div>
+<h2>Everything your business needs, handled for you</h2>
+<p dir="rtl" lang="ar">خدماتنا — كل ما تحتاجه شركتك، نتولّاه عنك</p>
+</div>
+<div class="grid">
+<div class="card"><div class="num">01</div><h3>Company Formation &amp; Commercial Registration</h3><h4 dir="rtl" lang="ar">تأسيس الشركات والسجل التجاري</h4><p>Setting up your company and completing its commercial registration from start to finish.</p></div>
+<div class="card"><div class="num">02</div><h3>Trade Licence Issuance &amp; Renewal</h3><h4 dir="rtl" lang="ar">إصدار وتجديد الرخصة التجارية</h4><p>Issuing new trade licences and renewing existing ones on time, without the hassle.</p></div>
+<div class="card"><div class="num">03</div><h3>Ministry of Labour &amp; Sponsorship Transfers</h3><h4 dir="rtl" lang="ar">وزارة العمل ونقل الكفالات</h4><p>Labour ministry transactions and sponsorship transfers handled accurately and promptly.</p></div>
+<div class="card"><div class="num">04</div><h3>Visas &amp; Residence Permits</h3><h4 dir="rtl" lang="ar">التأشيرات والإقامات</h4><p>Work visas and residence permits for you and your employees, issued and renewed.</p></div>
+<div class="card"><div class="num">05</div><h3>Tax Cards &amp; Tax Files</h3><h4 dir="rtl" lang="ar">البطاقات والملفات الضريبية</h4><p>Opening and maintaining your company's tax card and tax file in good standing.</p></div>
+<div class="card"><div class="num">06</div><h3>Bank Account Opening</h3><h4 dir="rtl" lang="ar">فتح الحسابات البنكية</h4><p>Assistance with opening corporate bank accounts and preparing the required documents.</p></div>
+<div class="card"><div class="num">07</div><h3>WPS Payroll Registration</h3><h4 dir="rtl" lang="ar">التسجيل في نظام حماية الأجور (WPS)</h4><p>Registering your company and employees in the Wage Protection System.</p></div>
+<div class="card"><div class="num">08</div><h3>Electronic &amp; Home Licences</h3><h4 dir="rtl" lang="ar">الرخص الإلكترونية والمنزلية</h4><p>E-commerce and home-business licences to launch your activity the right way.</p></div>
+</div>
+</div>
+</section>
+<section class="why" id="why">
+<div class="wrap">
+<div class="sec-head">
+<div class="kicker">Why ALDOOQ</div>
+<h2>One company. Every transaction.</h2>
+<p dir="rtl" lang="ar">لماذا الدووق؟ شركة واحدة… لكل معاملاتك</p>
+</div>
+<div class="feats">
+<div class="feat"><div class="ico">◆</div><h3>Complete</h3><h4 dir="rtl" lang="ar">متكاملة</h4><p>All your government and PRO transactions under one roof — no need to chase multiple offices.</p></div>
+<div class="feat"><div class="ico">◆</div><h3>Specialised</h3><h4 dir="rtl" lang="ar">متخصصة</h4><p>A team dedicated to company services, licences, labour and immigration procedures.</p></div>
+<div class="feat"><div class="ico">◆</div><h3>Experienced</h3><h4 dir="rtl" lang="ar">ذات خبرة</h4><p>Practical know-how that saves you time, avoids delays and gets things done right.</p></div>
+<div class="feat"><div class="ico">◆</div><h3>One PRO's Cost</h3><h4 dir="rtl" lang="ar">بتكلفة معقّب واحد</h4><p>The strength of a full company at your service — for the cost of a single PRO.</p></div>
+</div>
+</div>
+</section>
+<section>
+<div class="wrap">
+<div class="sec-head">
+<div class="kicker">How It Works</div>
+<h2>Simple from the first message</h2>
+<p dir="rtl" lang="ar">كيف نعمل؟ ببساطة، من أول رسالة</p>
+</div>
+<div class="steps">
+<div class="step"><div class="n">1</div><h3>Contact Us · تواصل معنا</h3><p>Message us on WhatsApp or by email and tell us what you need.</p></div>
+<div class="step"><div class="n">2</div><h3>We Handle It · نتولّى المعاملة</h3><p>We prepare the documents and follow up with the relevant authorities.</p></div>
+<div class="step"><div class="n">3</div><h3>Done · إنجاز وتسليم</h3><p>We keep you updated until your transaction is complete.</p></div>
+</div>
+</div>
+</section>
+<section id="contact" style="padding-top:0">
+<div class="wrap">
+<div class="contact">
+<h2>Ready to get started?</h2>
+<div class="ar" dir="rtl" lang="ar">جاهز للبدء؟ تواصل معنا اليوم</div>
+<p>Tell us about your company or transaction and our team will take it from there.<br><span dir="rtl" lang="ar">أخبرنا عن شركتك أو معاملتك، وسيتولّى فريقنا الباقي.</span></p>
+<div class="cta">
+<a class="btn btn-wa" href="https://wa.me/97433378737" target="_blank" rel="noopener">💬 WhatsApp · +974 33378737</a>
+<a class="btn btn-navy" href="mailto:Aldooqservices@gmail.com">✉ Aldooqservices@gmail.com</a>
+</div>
+</div>
+</div>
+</section>
+<footer>
+<div class="wrap">
+<b>ALDOOQ</b> · <span dir="rtl" lang="ar">الدووق لخدمات التعقيب</span><br>
+<a href="https://wa.me/97433378737" target="_blank" rel="noopener">+974 33378737</a> &nbsp;·&nbsp; <a href="mailto:Aldooqservices@gmail.com">Aldooqservices@gmail.com</a><br>
+© ALDOOQ — Qatar · قطر
+</div>
+</footer>
+<a class="wa-float" href="https://wa.me/97433378737" target="_blank" rel="noopener" aria-label="WhatsApp ALDOOQ">💬</a>
+</body>
+</html>
